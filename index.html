@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DeepSpectrumPhotography — High-Quality Photography, Full Wedding Coverage &amp; Events</title>
+  <meta name="description" content="DeepSpectrumPhotography offers high-quality photography, full wedding coverage, event photography, event videography, YouTube live broadcasts, and instant WhatsApp booking." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b0b0c;
+      --surface: #131316;
+      --surface-2: #1b1b20;
+      --text: #f5f2ec;
+      --muted: #b5afa4;
+      --gold: #d4b475;
+      --gold-soft: rgba(212, 180, 117, 0.16);
+      --border: rgba(245, 242, 236, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(14px);
+      background: rgba(11, 11, 12, 0.85);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .brand img {
+      width: 38px;
+      height: 38px;
+      object-fit: contain;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      border: 1px solid var(--gold);
+      transition: 0.2s ease;
+    }
+    .btn-gold {
+      background: var(--gold);
+      color: #0b0b0c;
+    }
+    .btn-gold:hover { filter: brightness(1.08); }
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+    .hero {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 88px 24px 72px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      font-size: 0.78rem;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.6rem, 5vw, 4.4rem);
+      font-weight: 500;
+      line-height: 1.06;
+      margin-bottom: 20px;
+    }
+    h1 em { color: var(--gold); font-style: italic; }
+    .hero p { color: var(--muted); font-size: 1.04rem; max-width: 58ch; margin-bottom: 28px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 14px; }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+    }
+    .hero-card img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+    }
+    .hero-card-body { padding: 20px; }
+    .hero-card-body small { color: var(--gold); letter-spacing: 0.12em; text-transform: uppercase; }
+    .hero-card-body p { margin-top: 6px; color: var(--muted); font-size: 0.92rem; }
+
+    section {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 64px 24px;
+      border-top: 1px solid var(--border);
+    }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: end;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      font-weight: 500;
+    }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-btn {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      background: var(--gold-soft);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      padding: 24px;
+    }
+    .gallery-item {
+      padding: 0;
+      cursor: pointer;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+    .gallery-item:hover img { transform: scale(1.03); }
+    .gallery-meta { padding: 16px 18px; }
+    .gallery-meta span { font-size: 0.78rem; color: var(--gold); text-transform: uppercase; letter-spacing: 0.1em; }
+    .gallery-meta h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; margin-top: 4px; }
+
+    .price {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      color: var(--gold);
+      margin: 10px 0 14px;
+    }
+    .card ul { list-style: none; color: var(--muted); font-size: 0.92rem; display: grid; gap: 8px; margin-bottom: 20px; }
+
+    .inquiry-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px;
+    }
+    form { display: grid; gap: 14px; }
+    input, select, textarea {
+      width: 100%;
+      padding: 13px 15px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+    textarea { min-height: 100px; resize: vertical; }
+
+    footer {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 36px 24px 72px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 50;
+      padding: 14px 20px;
+      border-radius: 999px;
+      background: #25d366;
+      color: #08130c;
+      font-weight: 600;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(0,0,0,0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-height: 85vh; border-radius: 14px; }
+
+    @media (max-width: 900px) {
+      .hero, .grid-3, .inquiry-box { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="#top">
+        <img id="brandLogo" src="logo.png" alt="DeepSpectrumPhotography Logo" onerror="this.style.display='none'" />
+        <span>DeepSpectrumPhotography</span>
+      </a>
+      <div class="nav-links">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#services">Services</a>
+        <a href="#packages">Packages</a>
+        <a href="#inquiry">Inquiry</a>
+      </div>
+      <a class="btn btn-gold" id="topWaBtn" href="#" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="border-top:none;">
+      <div>
+        <div class="eyebrow">Luxury Visual Studio</div>
+        <h1>High-Quality Photography &amp; <em>Full Wedding</em> Coverage.</h1>
+        <p>
+          DeepSpectrumPhotography delivers high-quality photography, complete full wedding coverage,
+          event photography, event videography, and seamless YouTube live broadcasts. Every frame is crafted
+          with clarity, emotion, and timeless luxury — book directly via WhatsApp.
+        </p>
+        <div class="actions">
+          <a class="btn btn-gold" id="heroWaBtn" href="#" target="_blank" rel="noopener">Book on WhatsApp</a>
+          <a class="btn btn-ghost" id="ytLiveBtn" href="#" target="_blank" rel="noopener">YouTube Channel &amp; Live</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80" alt="Full Wedding Photography" />
+        <div class="hero-card-body">
+          <small>Signature Photography</small>
+          <p>High-resolution wedding stories, candid emotions, and refined event coverage.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Selected Work</div>
+          <h2>HD Portfolio</h2>
+        </div>
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="wedding">Full Weddings</button>
+          <button class="filter-btn" data-filter="editorial">Photography</button>
+          <button class="filter-btn" data-filter="events">Events</button>
+        </div>
+      </div>
+      <div class="grid-3" id="galleryGrid">
+        <article class="card gallery-item" data-cat="wedding">
+          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1000&q=80" alt="Full Wedding Coverage" />
+          <div class="gallery-meta"><span>Full Weddings</span><h3>Complete Ceremony Coverage</h3></div>
+        </article>
+        <article class="card gallery-item" data-cat="editorial">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80" alt="High-Quality Portrait Photography" />
+          <div class="gallery-meta"><span>Photography</span><h3>Editorial &amp; Portrait Studies</h3></div>
+        </article>
+        <article class="card gallery-item" data-cat="events">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1000&q=80" alt="Event Photography and Videography" />
+          <div class="gallery-meta"><span>Events</span><h3>Event Photo &amp; Film Coverage</h3></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">What We Do</div>
+          <h2>Photography, Films &amp; Live Broadcasts</h2>
+        </div>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="eyebrow">Full Wedding Coverage</div>
+          <h3>Complete Wedding Photography &amp; Films</h3>
+          <p style="color:var(--muted); margin:10px 0 18px;">End-to-end multi-day wedding coverage capturing every ritual, candid portrait, and celebration in high resolution.</p>
+          <a class="btn btn-ghost" id="weddingHighlightLink" href="#" target="_blank" rel="noopener">Watch Films on YouTube</a>
+        </div>
+        <div class="card">
+          <div class="eyebrow">Event Coverage</div>
+          <h3>Event Photography &amp; Videography</h3>
+          <p style="color:var(--muted); margin:10px 0 18px;">Professional photo and cinematic video coverage for corporate events, cultural functions, concerts, and private celebrations.</p>
+          <a class="btn btn-ghost" id="showreelLink" href="#" target="_blank" rel="noopener">View Showreel</a>
+        </div>
+        <div class="card">
+          <div class="eyebrow">Live Streaming</div>
+          <h3>YouTube Live Broadcasts</h3>
+          <p style="color:var(--muted); margin:10px 0 18px;">All live events stream smoothly on YouTube so guests worldwide can watch effortlessly without slowing down the website.</p>
+          <a class="btn btn-gold" id="ytCardLink" href="#" target="_blank" rel="noopener">Go to YouTube Live</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="packages">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Curated Coverage</div>
+          <h2>Packages</h2>
+        </div>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Essential Photography</h3>
+          <div class="price">Custom Quote</div>
+          <ul>
+            <li>High-quality candid &amp; traditional photography</li>
+            <li>Online high-resolution gallery</li>
+            <li>Professionally edited images</li>
+          </ul>
+          <a class="btn btn-ghost" href="#inquiry">Book Essential</a>
+        </div>
+        <div class="card" style="border-color:var(--gold);">
+          <h3>Full Wedding Signature</h3>
+          <div class="price">Most Popular</div>
+          <ul>
+            <li>Complete full wedding photography &amp; videography</li>
+            <li>Colour-graded feature film &amp; highlights</li>
+            <li>Dedicated YouTube delivery support</li>
+          </ul>
+          <a class="btn btn-gold" href="#inquiry">Book Signature</a>
+        </div>
+        <div class="card">
+          <h3>Grand Event &amp; Broadcast</h3>
+          <div class="price">Full Suite</div>
+          <ul>
+            <li>Multi-camera event photo &amp; film team</li>
+            <li>YouTube live streaming coordination</li>
+            <li>Priority delivery &amp; bespoke albums</li>
+          </ul>
+          <a class="btn btn-ghost" href="#inquiry">Book Grand Suite</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="inquiry">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Instant Booking</div>
+          <h2>Inquiry &amp; Direct WhatsApp</h2>
+        </div>
+      </div>
+      <div class="inquiry-box">
+        <div>
+          <h3 style="font-family:'Cormorant Garamond',serif; font-size:2rem; margin-bottom:10px;">Lock Your Date</h3>
+          <p style="color:var(--muted); margin-bottom:18px;">
+            Fill in the form and your inquiry will open directly in WhatsApp with all your event details pre-filled.
+          </p>
+          <p style="color:var(--gold);" id="contactEmailText"></p>
+        </div>
+        <form id="waForm">
+          <input type="text" id="clientName" placeholder="Your Name" required />
+          <input type="text" id="eventDate" placeholder="Event Date / City (e.g. 14 Feb, Oldbury)" required />
+          <select id="serviceType">
+            <option value="Full Wedding Photography & Videography">Full Wedding Photography &amp; Videography</option>
+            <option value="High-Quality Photography">High-Quality Photography</option>
+            <option value="Event Photography & Videography">Event Photography &amp; Videography</option>
+            <option value="YouTube Live Streaming Setup">YouTube Live Streaming Setup</option>
+          </select>
+          <textarea id="clientNotes" placeholder="Tell us about your event or special requirements..."></textarea>
+          <button class="btn btn-gold" type="submit">Send Inquiry on WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>© <span id="year"></span> DeepSpectrumPhotography. All rights reserved.</div>
+    <div style="display:flex; gap:18px;">
+      <a id="igLink" href="#" target="_blank" rel="noopener">Instagram</a>
+      <a id="ytFooterLink" href="#" target="_blank" rel="noopener">YouTube</a>
+    </div>
+  </footer>
+
+  <a class="wa-float" id="floatWaBtn" href="#" target="_blank" rel="noopener">WhatsApp</a>
+
+  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
+    <img id="lightboxImg" src="" alt="Preview" />
+  </div>
+
+  <script>
+    const CONFIG = {
+      whatsappNumber: "447427572500", // Replace with your WhatsApp number (with country code, no +)
+      email: "bookings@deepspectrumphotography.com",
+      instagramUrl: "https://instagram.com/deepspectrumphotography",
+      youtubeUrl: "https://youtube.com/DeepSpectrumPhotography",
+      weddingHighlightUrl: "https://youtube.com/",
+      showreelUrl: "https://youtube.com/"
+    };
+
+    const defaultMsg = encodeURIComponent("Hello DeepSpectrumPhotography, I would like to inquire about a booking.");
+    const waBase = `https://wa.me/${CONFIG.whatsappNumber}?text=${defaultMsg}`;
+
+    ["topWaBtn", "heroWaBtn", "floatWaBtn"].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.href = waBase;
+    });
+    document.getElementById("ytLiveBtn").href = CONFIG.youtubeUrl;
+    document.getElementById("ytCardLink").href = CONFIG.youtubeUrl;
+    document.getElementById("ytFooterLink").href = CONFIG.youtubeUrl;
+    document.getElementById("weddingHighlightLink").href = CONFIG.weddingHighlightUrl;
+    document.getElementById("showreelLink").href = CONFIG.showreelUrl;
+    document.getElementById("igLink").href = CONFIG.instagramUrl;
+    document.getElementById("contactEmailText").textContent = `Email: ${CONFIG.email}`;
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const filter = btn.dataset.filter;
+        document.querySelectorAll(".gallery-item").forEach(item => {
+          item.style.display = (filter === "all" || item.dataset.cat === filter) ? "" : "none";
+        });
+      });
+    });
+
+    document.querySelectorAll(".gallery-item img").forEach(img => {
+      img.addEventListener("click", () => {
+        document.getElementById("lightboxImg").src = img.src;
+        document.getElementById("lightbox").classList.add("open");
+      });
+    });
+
+    document.getElementById("waForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const name = document.getElementById("clientName").value.trim();
+      const date = document.getElementById("eventDate").value.trim();
+      const service = document.getElementById("serviceType").value;
+      const notes = document.getElementById("clientNotes").value.trim();
+      const text = `Hello DeepSpectrumPhotography,\nName: ${name}\nDate/City: ${date}\nService: ${service}\nNotes: ${notes || "-"}`;
+      window.open(`https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
