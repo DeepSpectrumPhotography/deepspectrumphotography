@@ -432,7 +432,6 @@
           <p style="color:var(--muted); margin-bottom:18px;">
             Fill in the form and your inquiry will open directly in WhatsApp with all your event details pre-filled.
           </p>
-          <p style="color:var(--gold);" id="contactEmailText"></p>
         </div>
         <form id="waForm">
           <input type="text" id="clientName" placeholder="Your Name" required />
@@ -487,7 +486,6 @@
     document.getElementById("weddingHighlightLink").href = CONFIG.weddingHighlightUrl;
     document.getElementById("showreelLink").href = CONFIG.showreelUrl;
     document.getElementById("igLink").href = CONFIG.instagramUrl;
-    document.getElementById("contactEmailText").textContent = `Email: ${CONFIG.email}`;
     document.getElementById("year").textContent = new Date().getFullYear();
 
     document.querySelectorAll(".filter-btn").forEach(btn => {
