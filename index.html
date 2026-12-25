@@ -354,4 +354,429 @@ footer {
   position: fixed;
   right: 22px;
   bottom: 22px;
-  z-
+  z-index: 50;
+  padding: 14px 20px;
+  border-radius: 999px;
+  background: #25d366;
+  color: #08130c;
+  font-weight: 600;
+}
+
+@media (max-width:900px) {
+  .hero,
+  .grid-3,
+  .inquiry-box {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
+
+@media (max-width:600px) {
+  .hero {
+    padding-top: 50px;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+  }
+
+  .brand {
+    font-size: 1.1rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav class="nav">
+
+<a class="brand" href="#top">
+<img src="logo.png" alt="Deep Spectrum Photography Logo"
+onerror="this.style.display='none'">
+<span>Deep Spectrum Photography</span>
+</a>
+
+<div class="nav-links">
+<a href="#portfolio">Portfolio</a>
+<a href="#services">Services</a>
+<a href="#packages">Packages</a>
+<a href="#inquiry">Inquiry</a>
+</div>
+
+<a class="btn btn-gold"
+href="https://wa.me/447427572500"
+target="_blank" rel="noopener noreferrer">
+WhatsApp
+</a>
+
+</nav>
+</header>
+
+<main id="top">
+
+<section class="hero" style="border-top:none;">
+
+<div>
+
+<div class="eyebrow">
+Luxury Visual Studio | Birmingham
+</div>
+
+<h1>
+High-Quality Photography &amp;
+<em>Full Wedding</em> Coverage.
+</h1>
+
+<p>
+Deep Spectrum Photography provides professional wedding photography,
+cinematic wedding videography, event photography, event films and
+YouTube live broadcasts in Birmingham and surrounding areas.
+We capture special moments with creativity, attention to detail
+and timeless visual storytelling.
+</p>
+
+<div class="actions">
+
+<a class="btn btn-gold"
+href="https://wa.me/447427572500"
+target="_blank" rel="noopener noreferrer">
+Book on WhatsApp
+</a>
+
+<a class="btn btn-ghost"
+href="https://www.youtube.com/@deepspectrumphotography"
+target="_blank" rel="noopener noreferrer">
+YouTube Channel &amp; Live
+</a>
+
+</div>
+</div>
+
+<div class="hero-card">
+
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80"
+alt="Wedding photography illustration">
+
+<div class="hero-card-body">
+<small>Signature Photography</small>
+<p>High-resolution wedding stories, candid emotions and refined event coverage.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="portfolio">
+
+<div class="section-head">
+
+<div>
+
+<div class="eyebrow">Selected Work</div>
+<h2>HD Portfolio</h2>
+
+<p style="color:var(--muted);margin-top:12px;">
+Explore our latest wedding photography, portraits,
+events and cinematic work on Instagram.
+</p>
+
+<a class="btn btn-gold"
+style="margin-top:22px;"
+href="https://www.instagram.com/deepspectrumphotography/"
+target="_blank" rel="noopener noreferrer">
+View Our Work on Instagram
+</a>
+
+</div>
+
+<div class="filters">
+
+<button class="filter-btn active" data-filter="all">All</button>
+<button class="filter-btn" data-filter="wedding">Full Weddings</button>
+<button class="filter-btn" data-filter="editorial">Photography</button>
+<button class="filter-btn" data-filter="events">Events</button>
+
+</div>
+
+</div>
+
+<div class="grid-3" id="galleryGrid">
+
+<article class="card gallery-item" data-cat="wedding">
+<img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1000&q=80"
+alt="Wedding photography illustration">
+<div class="gallery-meta">
+<span>Full Weddings</span>
+<h3>Complete Ceremony Coverage</h3>
+</div>
+</article>
+
+<article class="card gallery-item" data-cat="editorial">
+<img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80"
+alt="Portrait photography illustration">
+<div class="gallery-meta">
+<span>Photography</span>
+<h3>Editorial &amp; Portrait Studies</h3>
+</div>
+</article>
+
+<article class="card gallery-item" data-cat="events">
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1000&q=80"
+alt="Event photography illustration">
+<div class="gallery-meta">
+<span>Events</span>
+<h3>Event Photo &amp; Film Coverage</h3>
+</div>
+</article>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<div class="section-head">
+<div>
+<div class="eyebrow">What We Do</div>
+<h2>Photography, Films &amp; Live Broadcasts</h2>
+</div>
+</div>
+
+<div class="grid-3">
+
+<div class="card">
+<div class="eyebrow">Full Wedding Coverage</div>
+<h3>Complete Wedding Photography &amp; Films</h3>
+<p style="color:var(--muted);margin:10px 0 18px;">
+Professional wedding photography and cinematic films
+covering ceremonies, celebrations and special moments.
+</p>
+<a class="btn btn-ghost"
+href="https://www.youtube.com/@deepspectrumphotography"
+target="_blank" rel="noopener noreferrer">
+Watch Films on YouTube
+</a>
+</div>
+
+<div class="card">
+<div class="eyebrow">Event Coverage</div>
+<h3>Event Photography &amp; Videography</h3>
+<p style="color:var(--muted);margin:10px 0 18px;">
+Professional photography and video coverage for
+corporate events, cultural functions and private celebrations.
+</p>
+<a class="btn btn-ghost"
+href="https://www.youtube.com/@deepspectrumphotography"
+target="_blank" rel="noopener noreferrer">
+View Showreel
+</a>
+</div>
+
+<div class="card">
+<div class="eyebrow">Live Streaming</div>
+<h3>YouTube Live Broadcasts</h3>
+<p style="color:var(--muted);margin:10px 0 18px;">
+Live event streaming services for weddings and special occasions.
+</p>
+<a class="btn btn-gold"
+href="https://www.youtube.com/@deepspectrumphotography"
+target="_blank" rel="noopener noreferrer">
+Go to YouTube Live
+</a>
+</div>
+
+</div>
+</section>
+
+<section id="packages">
+
+<div class="section-head">
+<div>
+<div class="eyebrow">Curated Coverage</div>
+<h2>Packages</h2>
+</div>
+</div>
+
+<div class="grid-3">
+
+<div class="card">
+<h3>Essential Photography</h3>
+<div class="price">Custom Quote</div>
+<ul>
+<li>High-quality candid and traditional photography</li>
+<li>Online high-resolution gallery</li>
+<li>Professionally edited images</li>
+</ul>
+<a class="btn btn-ghost" href="#inquiry">Book Essential</a>
+</div>
+
+<div class="card" style="border-color:var(--gold);">
+<h3>Full Wedding Signature</h3>
+<div class="price">Most Popular</div>
+<ul>
+<li>Complete wedding photography and videography</li>
+<li>Colour-graded feature film and highlights</li>
+<li>Dedicated YouTube delivery support</li>
+</ul>
+<a class="btn btn-gold" href="#inquiry">Book Signature</a>
+</div>
+
+<div class="card">
+<h3>Grand Event &amp; Broadcast</h3>
+<div class="price">Full Suite</div>
+<ul>
+<li>Multi-camera event photography and film coverage</li>
+<li>YouTube live streaming coordination</li>
+<li>Priority delivery and bespoke albums</li>
+</ul>
+<a class="btn btn-ghost" href="#inquiry">Book Grand Suite</a>
+</div>
+
+</div>
+</section>
+
+<section id="inquiry">
+
+<div class="section-head">
+<div>
+<div class="eyebrow">Instant Booking</div>
+<h2>Inquiry &amp; Direct WhatsApp</h2>
+</div>
+</div>
+
+<div class="inquiry-box">
+
+<div>
+<h3 style="font-family:'Cormorant Garamond',serif;font-size:2rem;margin-bottom:10px;">
+Lock Your Date
+</h3>
+
+<p style="color:var(--muted);">
+Fill in the form and your inquiry will open directly
+in WhatsApp with your event details pre-filled.
+</p>
+</div>
+
+<form id="waForm">
+
+<input type="text" id="clientName"
+placeholder="Your Name" required>
+
+<input type="text" id="eventDate"
+placeholder="Event Date / City (e.g. 14 Feb, Oldbury)" required>
+
+<select id="serviceType">
+<option>Full Wedding Photography &amp; Videography</option>
+<option>High-Quality Photography</option>
+<option>Event Photography &amp; Videography</option>
+<option>YouTube Live Streaming Setup</option>
+</select>
+
+<textarea id="clientNotes"
+placeholder="Tell us about your event or special requirements..."></textarea>
+
+<button class="btn btn-gold" type="submit">
+Send Inquiry on WhatsApp
+</button>
+
+</form>
+</div>
+</section>
+
+</main>
+
+<footer>
+
+<div>
+&copy; <span id="year"></span>
+Deep Spectrum Photography. All rights reserved.
+</div>
+
+<div style="display:flex;gap:18px;">
+
+<a href="https://www.instagram.com/deepspectrumphotography/"
+target="_blank" rel="noopener noreferrer">
+Instagram
+</a>
+
+<a href="https://www.youtube.com/@deepspectrumphotography"
+target="_blank" rel="noopener noreferrer">
+YouTube
+</a>
+
+</div>
+</footer>
+
+<a class="wa-float"
+href="https://wa.me/447427572500"
+target="_blank" rel="noopener noreferrer">
+WhatsApp
+</a>
+
+<script>
+"use strict";
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+document.querySelectorAll(".filter-btn").forEach(function(button) {
+
+button.addEventListener("click", function() {
+
+document.querySelectorAll(".filter-btn").forEach(function(b) {
+b.classList.remove("active");
+});
+
+button.classList.add("active");
+
+const filter = button.dataset.filter;
+
+document.querySelectorAll(".gallery-item").forEach(function(item) {
+item.style.display =
+(filter === "all" || item.dataset.cat === filter)
+? "" : "none";
+});
+
+});
+
+});
+
+document.getElementById("waForm").addEventListener("submit", function(event) {
+
+event.preventDefault();
+
+const name = document.getElementById("clientName").value.trim();
+const date = document.getElementById("eventDate").value.trim();
+const service = document.getElementById("serviceType").value;
+const notes = document.getElementById("clientNotes").value.trim();
+
+if (!name || !date) {
+alert("Please enter your name and event date/city.");
+return;
+}
+
+const message =
+"Hello Deep Spectrum Photography,\n" +
+"I would like to inquire about a booking.\n\n" +
+"Name: " + name + "\n" +
+"Date/City: " + date + "\n" +
+"Service: " + service + "\n" +
+"Notes: " + (notes || "Not provided");
+
+const url =
+"https://wa.me/447427572500?text=" +
+encodeURIComponent(message);
+
+window.location.href = url;
+
+});
+
+</script>
+
+</body>
+</html>
