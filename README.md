@@ -1,16 +1,28 @@
-## Hi there 👋
+# Deep Spectrum Photography
 
-<!--
-**DeepSpectrumPhotography/deepspectrumphotography** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Professional Wedding Photography & Videography in Birmingham, UK.
 
-Here are some ideas to get you started:
+## Our Services
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Wedding Photography
+- Cinematic Wedding Videography
+- Event Photography & Videography
+- Portrait Photography
+- YouTube Live Streaming
+- Full Wedding Coverage
+
+## About Us
+
+Deep Spectrum Photography provides professional photography and videography services in Birmingham and surrounding areas.
+
+We specialise in capturing weddings, celebrations and special moments through high-quality photography and cinematic films.
+
+## Visit Our Website
+
+https://deepspectrumphotography.github.io/deepspectrumphotography/
+
+## Contact Us
+
+Phone / WhatsApp: +44 7427 572500
+
+Location: Birmingham, United Kingdom
